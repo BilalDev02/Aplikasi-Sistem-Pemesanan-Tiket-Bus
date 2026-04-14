@@ -1,0 +1,63 @@
+G:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\bin\Debug\net9.0-windows\Program Pemesanan Tiket Bus.exe
+G:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\bin\Debug\net9.0-windows\Program Pemesanan Tiket Bus.deps.json
+G:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\bin\Debug\net9.0-windows\Program Pemesanan Tiket Bus.runtimeconfig.json
+G:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\bin\Debug\net9.0-windows\Program Pemesanan Tiket Bus.dll
+G:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\bin\Debug\net9.0-windows\Program Pemesanan Tiket Bus.pdb
+G:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\obj\Debug\net9.0-windows\Program_Pemesanan_Tiket_Bus.Login.resources
+G:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\obj\Debug\net9.0-windows\Program Pemesanan Tiket Bus.csproj.GenerateResource.cache
+G:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\obj\Debug\net9.0-windows\Program Pemesanan Tiket Bus.GeneratedMSBuildEditorConfig.editorconfig
+G:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\obj\Debug\net9.0-windows\Program Pemesanan Tiket Bus.AssemblyInfoInputs.cache
+G:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\obj\Debug\net9.0-windows\Program Pemesanan Tiket Bus.AssemblyInfo.cs
+G:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\obj\Debug\net9.0-windows\Program Pemesanan Tiket Bus.csproj.CoreCompileInputs.cache
+G:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\obj\Debug\net9.0-windows\Program Pemesanan Tiket Bus.dll
+G:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\obj\Debug\net9.0-windows\refint\Program Pemesanan Tiket Bus.dll
+G:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\obj\Debug\net9.0-windows\Program Pemesanan Tiket Bus.pdb
+G:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\obj\Debug\net9.0-windows\Program Pemesanan Tiket Bus.genruntimeconfig.cache
+G:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\obj\Debug\net9.0-windows\ref\Program Pemesanan Tiket Bus.dll
+E:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\bin\Debug\net9.0-windows\Program Pemesanan Tiket Bus.exe
+E:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\bin\Debug\net9.0-windows\Program Pemesanan Tiket Bus.deps.json
+E:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\bin\Debug\net9.0-windows\Program Pemesanan Tiket Bus.runtimeconfig.json
+E:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\bin\Debug\net9.0-windows\Program Pemesanan Tiket Bus.dll
+E:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\bin\Debug\net9.0-windows\Program Pemesanan Tiket Bus.pdb
+E:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\obj\Debug\net9.0-windows\Program_Pemesanan_Tiket_Bus.Bayar.resources
+E:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\obj\Debug\net9.0-windows\Program_Pemesanan_Tiket_Bus.Cetak.resources
+E:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\obj\Debug\net9.0-windows\Program_Pemesanan_Tiket_Bus.Login.resources
+E:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\obj\Debug\net9.0-windows\Program_Pemesanan_Tiket_Bus.Pesanan.resources
+E:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\obj\Debug\net9.0-windows\Program Pemesanan Tiket Bus.csproj.GenerateResource.cache
+E:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\obj\Debug\net9.0-windows\Program Pemesanan Tiket Bus.GeneratedMSBuildEditorConfig.editorconfig
+E:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\obj\Debug\net9.0-windows\Program Pemesanan Tiket Bus.AssemblyInfoInputs.cache
+E:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\obj\Debug\net9.0-windows\Program Pemesanan Tiket Bus.AssemblyInfo.cs
+E:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\obj\Debug\net9.0-windows\Program Pemesanan Tiket Bus.csproj.CoreCompileInputs.cache
+E:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\obj\Debug\net9.0-windows\Program Pemesanan Tiket Bus.dll
+E:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\obj\Debug\net9.0-windows\refint\Program Pemesanan Tiket Bus.dll
+E:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\obj\Debug\net9.0-windows\Program Pemesanan Tiket Bus.pdb
+E:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\obj\Debug\net9.0-windows\Program Pemesanan Tiket Bus.genruntimeconfig.cache
+E:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\obj\Debug\net9.0-windows\ref\Program Pemesanan Tiket Bus.dll
+D:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\bin\Debug\net9.0-windows\Program Pemesanan Tiket Bus.exe
+D:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\bin\Debug\net9.0-windows\Program Pemesanan Tiket Bus.deps.json
+D:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\bin\Debug\net9.0-windows\Program Pemesanan Tiket Bus.runtimeconfig.json
+D:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\bin\Debug\net9.0-windows\Program Pemesanan Tiket Bus.dll
+D:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\bin\Debug\net9.0-windows\Program Pemesanan Tiket Bus.pdb
+D:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\obj\Debug\net9.0-windows\Program_Pemesanan_Tiket_Bus.Bayar.resources
+D:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\obj\Debug\net9.0-windows\Program_Pemesanan_Tiket_Bus.Cetak.resources
+D:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\obj\Debug\net9.0-windows\Program_Pemesanan_Tiket_Bus.Login.resources
+D:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\obj\Debug\net9.0-windows\Program_Pemesanan_Tiket_Bus.Pesanan.resources
+D:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\obj\Debug\net9.0-windows\Program Pemesanan Tiket Bus.csproj.GenerateResource.cache
+D:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\obj\Debug\net9.0-windows\Program Pemesanan Tiket Bus.GeneratedMSBuildEditorConfig.editorconfig
+D:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\obj\Debug\net9.0-windows\Program Pemesanan Tiket Bus.AssemblyInfoInputs.cache
+D:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\obj\Debug\net9.0-windows\Program Pemesanan Tiket Bus.AssemblyInfo.cs
+D:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\obj\Debug\net9.0-windows\Program Pemesanan Tiket Bus.csproj.CoreCompileInputs.cache
+D:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\obj\Debug\net9.0-windows\Program Pemesanan Tiket Bus.dll
+D:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\obj\Debug\net9.0-windows\refint\Program Pemesanan Tiket Bus.dll
+D:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\obj\Debug\net9.0-windows\Program Pemesanan Tiket Bus.pdb
+D:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\obj\Debug\net9.0-windows\Program Pemesanan Tiket Bus.genruntimeconfig.cache
+D:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\obj\Debug\net9.0-windows\ref\Program Pemesanan Tiket Bus.dll
+G:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\obj\Debug\net9.0-windows\Program_Pemesanan_Tiket_Bus.Bayar.resources
+G:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\obj\Debug\net9.0-windows\Program_Pemesanan_Tiket_Bus.Cetak.resources
+G:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\obj\Debug\net9.0-windows\Program_Pemesanan_Tiket_Bus.Pesanan.resources
+G:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\obj\Debug\net9.0-windows\Program_Pemesanan_Tiket_Bus.Properties.Resources.resources
+D:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\obj\Debug\net9.0-windows\Program_Pemesanan_Tiket_Bus.Properties.Resources.resources
+D:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\bin\Debug\net9.0-windows\BouncyCastle.Cryptography.dll
+D:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\bin\Debug\net9.0-windows\itextsharp.dll
+D:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\obj\Debug\net9.0-windows\Program Pemesanan Tiket Bus.csproj.AssemblyReference.cache
+D:\Kejurusan - RPL\C# Files\Program Pemesanan Tiket Bus\obj\Debug\net9.0-windows\Program .4DB000B4.Up2Date
